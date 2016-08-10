@@ -7,3 +7,7 @@
 ### 2.1 consul
 
 * [在ubuntu上安装consul](https://www.digitalocean.com/community/tutorials/how-to-configure-consul-in-a-production-environment-on-ubuntu-14-04)
+
+## 3. 持续层
+
+## 4. 缓存
