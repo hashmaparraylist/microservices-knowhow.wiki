@@ -10,4 +10,6 @@
 
 ## 3. 持续层
 
+* [MySQL 主从备份相关脚本](https://gist.github.com/hashmaparraylist/85df89ddfd82fe06f8e7dc19625e45a6)
+
 ## 4. 缓存
