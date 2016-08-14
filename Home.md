@@ -18,7 +18,8 @@
 
 ### 5.1 RabbitMQ
 
-* RabbitMQ入门介绍: 兔子和兔子窝 [中文翻译1(翻译较好，但是配图挂了)](http://blog.ftofficer.com/2010/03/translation-rabbitmq-python-rabbits-and-warrens/) [中文翻译2(翻译较差，但是配图完好，可配合翻译1同时食用)](http://www.cnblogs.com/gsblog/p/3826503.html)
+* [RabbitMQ入门介绍: 兔子和兔子窝 中文翻译1(翻译较好，但是配图挂了)](http://blog.ftofficer.com/2010/03/translation-rabbitmq-python-rabbits-and-warrens/) 
+* [RabbitMQ入门介绍: 兔子和兔子窝 中文翻译2(翻译较差，但是配图完好，可配合翻译1同时食用)](http://www.cnblogs.com/gsblog/p/3826503.html)
 * [在ubuntu上安装RabbitMQ](https://www.rabbitmq.com/install-debian.html) 
 * [RabbitMQ官方文档(包含集群构建，高可用性设置)](https://www.rabbitmq.com/documentation.html)
 * [各语言RabbitMQ开发教程](https://www.rabbitmq.com/getstarted.html)
